@@ -5,13 +5,13 @@
 }
 
 .container{
-    width: 1320px;
+    width: 1200px;
     margin: 0px auto;
     margin-top: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
-    /* background-color: brown; */
+    background-color: brown;
 }
 .heading{
     display: block;
@@ -30,4 +30,7 @@
     color: #757575;
     font-weight: 500;
     margin-top: 18px;
+}
+.comtainer-flex{
+    display: flex;
 }
